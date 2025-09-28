@@ -31,3 +31,18 @@ Create a new database:
 ```sql
 CREATE DATABASE banking_system;
 USE banking_system;
+-- User table
+CREATE TABLE user (
+    full_name VARCHAR(255),
+    email VARCHAR(255) PRIMARY KEY,
+    password VARCHAR(255)
+);
+
+-- Accounts table
+CREATE TABLE accounts (
+    account_number BIGINT PRIMARY KEY,
+    full_name VARCHAR(255),
+    email VARCHAR(255),
+    balance DECIMAL(10,2),
+    security_pin CHAR(4)
+);
